@@ -81,4 +81,16 @@ tailscale serve status
 
 4. 恢复代理后打开房间的 HTTPS 地址，确认能继续登录和收消息。如果临时关代理和 TUN 都无效，再从客户端检查设备是否在线，并在主机运行 tailscale serve status。
 
+
+### Tailscale 主机改名后
+
+旧的收藏链接可能失效。先在主机打开本机房间，确认服务仍在运行，再执行这两条命令更新 Serve 的房间入口。
+
+~~~powershell
+tailscale serve --bg http://127.0.0.1:17331
+tailscale serve status
+~~~
+
+在其他设备改用 Serve 输出的新 HTTPS 地址。如果使用了 Clash Verge 的域名绕过、DIRECT 或 Fake IP 例外规则，把旧域名替换为新域名。第一次打开可能需要等待新域名的 HTTPS 证书签发。
+
 [可选：用 ChatGPT 网页插件转交方案](docs/chatgpt-web.md)
