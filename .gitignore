@@ -1,0 +1,21 @@
+# Local runtime and credentials
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite*
+*.pem
+*.pfx
+*.key
+*.cer
+*.log
+credentials.xml
+auth.json
+user.json
+settings.local.json
+bridge.local.json
+token.json
+data/
+profile/
+node_modules/
